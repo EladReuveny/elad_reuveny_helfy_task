@@ -1,0 +1,204 @@
+@import 'tailwindcss';
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg-color: hsl(0, 0%, 0%);
+  --text-color: hsl(0, 0%, 100%);
+  --accent-color: hsl(209, 100%, 52%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: var(--bg-color);
+  color: var(--text-color);
+}
+
+.app-container {
+  max-width: 750px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+button {
+  cursor: pointer;
+  border: 1px solid var(--accent-color);
+  color: var(--text-color);
+  padding: 8px 12px;
+  border-radius: 10px;
+  transition: 0.2s ease;
+  font-size: 13px;
+}
+
+option {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+button:hover {
+  background: var(--accent-color);
+  transform: translateY(-1px);
+}
+
+.task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.task-form input,
+.task-form select {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--accent-color);
+  color: var(--text-color);
+  outline: none;
+}
+
+.task-form input:focus,
+.task-form select:focus {
+  box-shadow: 0 0 0 2px var(--accent-color);
+}
+
+.filter {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.task-card {
+  border: 1px solid var(--accent-color);
+  border-radius: 14px;
+  padding: 16px;
+  margin: 12px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: relative;
+  transition: 0.25s ease;
+}
+
+.task-card:hover {
+  transform: translateY(-3px);
+}
+
+.task-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.task-description {
+  opacity: 0.8;
+  font-size: 14px;
+}
+
+.task-priority {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.task-priority.low {
+  background-color: hsl(from hsl(120, 100%, 50%) h s l / 0.2);
+  color: hsl(120, 100%, 50%);
+}
+
+.task-priority.medium {
+  background-color: hsl(from hsl(60, 100%, 50%) h s l / 0.2);
+  color: hsl(60, 100%, 50%);
+}
+
+.task-priority.high {
+  background-color: hsl(from hsl(0, 100%, 50%) h s l / 0.2);
+  color: hsl(0, 100%, 50%);
+}
+
+.task-date {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.task-card button:first-of-type {
+  align-self: flex-end;
+}
+
+.task-state.completed {
+  background-color: hsl(from hsl(120, 100%, 50%) h s l / 0.2);
+  color: hsl(120, 100%, 50%);
+  text-decoration: line-through;
+}
+
+.task-state.pending {
+  background-color: hsl(from hsl(0, 100%, 50%) h s l / 0.2);
+  color: hsl(0, 100%, 50%);
+}
+
+.carousel-container {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.carousel-track {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 180px;
+}
+
+.dot {
+  height: 8px;
+  width: 8px;
+  margin: 4px;
+  display: inline-block;
+  border: 1px solid var(--accent-color);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.dot.active {
+  background: var(--accent-color);
+  transform: scale(1.2);
+}
+
+.empty {
+  text-align: center;
+  padding: 40px;
+  border: 1px dashed var(--accent-color);
+  border-radius: 12px;
+  opacity: 0.8;
+}
+
+dialog {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 16px;
+  border: 1px solid var(--accent-color);
+  border-radius: 12px;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  z-index: 1;
+}
