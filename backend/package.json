@@ -4,11 +4,9 @@
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "ts-node-dev server.ts",
     "build": "tsc",
-    "start": "node dist/server.js",
-     "start:dev": "nodemon --exec tsx ./index.ts"
+    "start": "node dist/index.js",
+    "dev": "tsx watch ./src/index.ts"
   },
   "keywords": [],
   "author": "",
@@ -21,9 +19,6 @@
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.6",
     "@types/node": "^26.1.0",
-    "nodemon": "^3.1.14",
-    "ts-node": "^10.9.2",
-    "ts-node-dev": "^2.0.0",
     "tsx": "^4.23.0",
     "typescript": "^6.0.3"
   },

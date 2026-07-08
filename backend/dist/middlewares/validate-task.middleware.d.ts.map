@@ -1,0 +1,1 @@
+{"version":3,"file":"validate-task.middleware.d.ts","sourceRoot":"","sources":["../../src/middlewares/validate-task.middleware.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,YAAY,EAAE,OAAO,EAAE,QAAQ,EAAE,MAAM,SAAS,CAAC;AAE/D,MAAM,CAAC,OAAO,UAAU,YAAY,CAClC,GAAG,EAAE,OAAO,EACZ,GAAG,EAAE,QAAQ,EACb,IAAI,EAAE,YAAY,kDAiBnB"}
